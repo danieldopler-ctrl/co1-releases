@@ -3,12 +3,21 @@
   <channel>
     <title>CO1</title>
     <item>
+      <title>CO1 0.4.0</title>
+      <pubDate>Fri, 04 Dec 2026 17:22:57 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description>New in 0.4.0: Tracker. Targets ranks the companies you want to work for by interest, hiring and someone you know there, with the roles you saved at each; Verification lists roles to check before you spend time on them; Closed roles keeps the roles you closed, accepted or archived, and can reopen them; Analytics counts your roles by stage and shows how far each got. Review is easier on a first resume: each waiting item says what it needs, Accept ready items accepts exactly the number it shows, Accept job and its bullets does a whole job at once, an accomplishment can be accepted with no date (Fill gaps asks later), and a number missing from its source passage is named beside it with Edit and accept. Your data updates on first launch (version 13 to 14) and a backup copy is kept first.</description>
+      <enclosure url="https://github.com/danieldopler-ctrl/co1-releases/releases/download/v0.4.0/CO1-0.4.0.dmg" type="application/octet-stream" sparkle:edSignature="vvfMi7qMiYrn59pzQrJukM+TLpGocwUsYzxAiCPbc9Hqs1dzkZy0KUqdW3eobx/ZNPy+1hfZ4f0/1Qmgg1/JBQ==" length="52631315" />
+    </item>
+    <item>
       <title>CO1 0.3.0</title>
       <pubDate>Sun, 29 Nov 2026 21:21:32 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
       <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-      <description>&lt;the release note from the PRD&gt;</description>
+      <description>New in 0.3.0: Chat, with four agents. Coach helps you choose a direction and decide what to do next; Profile turns a story into a story card, finds connections in your records and suggests wording and new skills; Roles keeps a role up to date from what you tell it, including recruiter and interview details; Documents changes your writing rules when you ask. Agents cite your records, and anything they propose waits on a card until you accept or apply it. Themes on Summary &amp; Skills, Ask in Chat on a role, and Settings, Agents to see and change each agent. Your data updates on first launch (version 11 to 13) and a backup copy is kept first.</description>
       <enclosure url="https://github.com/danieldopler-ctrl/co1-releases/releases/download/v0.3.0/CO1-0.3.0.dmg" type="application/octet-stream" sparkle:edSignature="RYqGK0Cu6HrbR7onB6vhGuqorwgMzC7XNmp9sDQ0Huph/gT3uXR8sOWBIDlu8l30Tvbv0mpanF+dvxASJ83NBQ==" length="50907264" />
     </item>
     <item>
