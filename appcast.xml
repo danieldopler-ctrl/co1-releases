@@ -3,6 +3,15 @@
   <channel>
     <title>CO1</title>
     <item>
+      <title>CO1 0.4.1</title>
+      <pubDate>Sun, 06 Dec 2026 03:24:11 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+      <description>New in 0.4.1: Reading your files is steadier. When the AI ties one record to a file that was not part of the read, CO1 now leaves out that record instead of rejecting the whole read, so Markdown and text notes are read. An assessment read whose answer ends early is tried once more, split in half when it held several files, and CO1 names any file it still could not read. When you add a file, CO1 says what kind it guessed; change it (Resume, Master bullets, Assessment, Evaluation, Award or Other) on Resume or in Documents, Source files. Assessment files go straight to Assessments, and a line after a read says where each file went. When a check refuses a figure or a date, the message names it. No data update.</description>
+      <enclosure url="https://github.com/danieldopler-ctrl/co1-releases/releases/download/v0.4.1/CO1-0.4.1.dmg" type="application/octet-stream" sparkle:edSignature="JjupidjQRS5buqMhd5sC9dtdCRBQ2Go6rNiRh4Hv6pJIrp9YMqa3zek01LUBAD5moAusXTgHDsyudf/eaDSXDA==" length="52548141" />
+    </item>
+    <item>
       <title>CO1 0.4.0</title>
       <pubDate>Fri, 04 Dec 2026 17:22:57 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
